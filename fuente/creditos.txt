@@ -1,0 +1,31 @@
+Texturas y cielo fotográficos usados en Curva del Faro
+- Poly Haven (CC0): abandoned_tank_farm_02 (cielo, retocado), aerial_grass_rock, forrest_ground_03, rock_05, sandstone_cracks, bark_brown_02.
+- ez-tree, de Dan Greenheck (licencia MIT): ramas de pino, roble y fresno.
+Motor: three.js (licencia MIT). Motos, piloto, circuito, pueblo, marcas de los rótulos y sonido: originales del juego.
+
+--- Licencia de ez-tree ---
+MIT License
+
+Copyright (c) 2024 Daniel Greenheck
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--- Añadido con los nuevos circuitos ---
+- Poly Haven (CC0): quarry_01, winter_lake_01 y the_sky_is_on_fire (cielos, retocados).
+- ambientCG (CC0): Snow003 (nieve).
